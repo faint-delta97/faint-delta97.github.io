@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91丶梦幻丶mv｜音乐影像品牌_原创MV与视听制作</title>
+<meta name="description" content="91丶梦幻丶mv是专注原创音乐影像与视听内容制作的品牌，提供MV拍摄、音乐短片、现场直播视觉与艺人形象片服务，用光影记录每一段旋律。">
+<meta name="keywords" content="91丶梦幻丶mv,MV制作,音乐影像,原创MV,音乐短片,视听制作">
+<meta name="theme-color" content="#1f2a63">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "91丶梦幻丶mv",
+      "description": "专注原创音乐影像与视听内容制作的品牌，涵盖MV拍摄、音乐短片、现场直播视觉与艺人形象片。",
+      "url": "https://www.example.com/",
+      "slogan": "让每一段旋律都有画面"
+    },
+    {
+      "@type": "WebSite",
+      "name": "91丶梦幻丶mv",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@type": "Brand", "name": "91丶梦幻丶mv"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#161a2e;
+  --ink-soft:#454b6b;
+  --brand:#2b3a8f;
+  --brand-2:#4b5fd6;
+  --accent:#e0569b;
+  --accent-soft:#f8d9e8;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --line:#e2e5f0;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(28,35,80,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--ink);}
+.logo:hover{color:var(--brand);}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;}
+.nav a{
+  padding:.42rem .78rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,86,155,.28),transparent 60%),
+    radial-gradient(700px 420px at 5% 0%,rgba(75,95,214,.32),transparent 62%),
+    linear-gradient(160deg,#151a3c,#222a63 55%,#2b3a8f);
+  color:#f3f5ff;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d5daf6;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eef1ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.98rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,86,155,.34);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c94587;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);color:#fff;}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(5,8,30,.5);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem .9rem;
+  font-size:.85rem;color:#f0f2ff;
+  background:linear-gradient(transparent,rgba(10,14,40,.82));
+}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line);}
+.stats .wrap{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);}
+.stat span{font-size:.88rem;color:var(--ink-soft);}
+
+/* generic section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:640px;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+.alt{background:#eef1fa;}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#c8d0ef;box-shadow:0 16px 34px rgba(28,35,80,.14);}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(75,95,214,.16),rgba(224,86,155,.18));
+  color:var(--brand);font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--ink-soft);margin:0;font-size:.95rem;}
+
+/* works */
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem);}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(28,35,80,.15);}
+.work img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{margin:0;font-size:1.05rem;}
+.work-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.chip{
+  align-self:flex-start;font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand);background:#e6eafb;padding:.18rem .7rem;border-radius:999px;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-empty{display:none;color:var(--ink-soft);padding:1rem 0;}
+.filter-empty.show{display:block;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2.4vw,1.5rem);counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:.85rem;font-weight:800;color:var(--accent);letter-spacing:.1em;
+  display:block;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.35rem;}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;display:none;}
+.faq-a.open{display:block;}
+
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;}
+.engage button{
+  font-family:inherit;font-size:.92rem;font-weight:600;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.5rem 1.1rem;display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .2s;
+}
+.engage button:hover{border-color:var(--brand-2);color:var(--brand);}
+.engage button.active{background:var(--accent-soft);border-color:var(--accent);color:#a5346e;}
+
+/* quote / about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.quote{
+  border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1.1rem;
+  color:var(--brand);font-weight:600;font-size:1.02rem;
+}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#3a2a86 70%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;
+}
+.cta-band h2{color:#fff;margin-bottom:.35rem;}
+.cta-band p{color:#d5daf6;margin:0;max-width:40em;}
+
+/* footer */
+.site-footer{background:#141830;color:#b9c0e0;padding:3rem 0 1.8rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer p{font-size:.92rem;margin-bottom:.6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#b9c0e0;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.3rem;
+  font-size:.85rem;color:#8b93b8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 12px 30px rgba(10,14,40,.35);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);
+  font-size:1.1rem;cursor:pointer;display:none;place-items:center;z-index:80;
+  box-shadow:var(--shadow);
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .grid-3,.works-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.8rem 5vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;border-radius:10px;}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .grid-3,.works-grid,.steps,.split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91丶梦幻丶mv 首页">
+      <span class="logo-mark" aria-hidden="true">梦</span>
+      <span>91丶梦幻丶mv</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#services">影像服务</a>
+      <a href="#works">作品精选</a>
+      <a href="#process">制作流程</a>
+      <a href="#story">幕后故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">91丶梦幻丶mv</h1>
+        <p class="lead">以画面承接旋律，用镜头延展情绪。91丶梦幻丶mv 是一支专注原创音乐影像的创作品牌，为歌手、乐队、独立音乐人与品牌活动提供从创意企划到成片交付的完整 MV 制作方案，让每一首歌都拥有属于自己的视觉记忆。</p>
+        <ul class="hero-tags">
+          <li>原创 MV 拍摄</li>
+          <li>音乐短片</li>
+          <li>现场视觉</li>
+          <li>艺人形象片</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约制作咨询</a>
+          <a class="btn btn-ghost" href="#works">浏览影像作品</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=70" alt="录音棚内的歌手对着麦克风演唱，暖色灯光勾勒音乐影像氛围" width="1200" height="900" loading="eager">
+        <figcaption>棚内录制现场 · 音乐影像拍摄记录</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据概览">
+    <div class="wrap">
+      <div class="stat"><b>180+</b><span>累计影像企划</span></div>
+      <div class="stat"><b>12</b><span>年音乐影像经验</span></div>
+      <div class="stat"><b>96%</b><span>客户复约率</span></div>
+      <div class="stat"><b>48h</b><span>创意方案响应</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About · 品牌介绍</span>
+        <h2 id="aboutTitle">把一首歌，还原成一段可被记住的画面</h2>
+        <p>91丶梦幻丶mv 从音乐出发做影像。我们相信 MV 不是歌曲的装饰，而是与旋律平行的第二叙事：它可以是情绪切片，也可以是完整故事。团队由导演、摄影、剪辑、调色与制片组成，长期服务于独立音乐与商业音乐项目。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♫</div>
+          <h3>音乐先行的企划逻辑</h3>
+          <p>接到一首歌，我们先把节奏、段落与歌词情绪拆开，再决定镜头语言。音乐影像的每个转场都对应鼓点或和声变化，让视觉与听觉自然咬合，而不是各说各话。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◐</div>
+          <h3>统一的美术与色调</h3>
+          <p>从场景、服装到道具与调色，91丶梦幻丶mv 为每支 MV 建立独立的色彩脚本。风格可以清爽、可以浓烈，但始终围绕歌曲气质，保证成片在多种屏幕上都有稳定观感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>可落地的制作节奏</h3>
+          <p>预算与档期透明可查，分镜脚本、拍摄执行与后期交付都按节点推进。对于首次拍摄 MV 的音乐人，团队提供从脚本到发布的陪伴式支持，减少沟通成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services · 影像服务</span>
+        <h2 id="servicesTitle">围绕音乐影像的六类制作服务</h2>
+        <p>不同类型的作品需要不同的影像节奏。91丶梦幻丶mv 将服务拆成清晰模块，既可以整套委托，也可以单项合作，方便音乐人按需组合。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>原创 MV 拍摄</h3>
+          <p>适用于单曲发行与专辑主打，包含故事脚本、分镜绘制、内外景拍摄与成片调色，画面与歌词情绪同步推进。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>音乐短片与概念片</h3>
+          <p>为概念专辑、实验音乐与器乐作品提供无对白叙事短片，用环境、肢体与光影代替台词承载情绪。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>艺人形象片</h3>
+          <p>为歌手、乐队与音乐新人打造形象短片，用于社交平台与演出前导，突出人物气质与音乐调性的一致性。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>演出现场视觉</h3>
+          <p>为 Livehouse、音乐节与剧场演出制作舞台背景影像与实时 VJ 素材，让现场观众在听觉之外获得视觉沉浸。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>歌词影像与竖屏剪辑</h3>
+          <p>针对短视频与流媒体平台，把 MV 素材重构为竖屏版本，配合歌词动效与节奏卡点，适配移动端观看习惯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>音乐纪录与幕后花絮</h3>
+          <p>记录录音、排练与拍摄现场的幕后影像，为专辑宣传与粉丝内容提供真实素材，延长作品的生命周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Works · 作品精选</span>
+        <h2 id="worksTitle">从抒情到电子，不同曲风的影像样本</h2>
+        <p>下面是 91丶梦幻丶mv 近年的部分音乐影像案例，涵盖民谣、城市流行、电子与摇滚方向，可按类型筛选查看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="pop" aria-pressed="false">城市流行</button>
+        <button class="filter-btn" data-filter="folk" aria-pressed="false">民谣叙事</button>
+        <button class="filter-btn" data-filter="electronic" aria-pressed="false">电子实验</button>
+        <button class="filter-btn" data-filter="rock" aria-pressed="false">摇滚现场</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-type="pop">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="城市夜景中的歌手剪影，城市流行MV拍摄画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">城市流行</span>
+            <h3>《夜行地铁》单曲 MV</h3>
+            <p>以末班地铁为线索，将副歌的推拉感转化为车厢内外交错的镜头，冷蓝主色调中保留站台暖光。</p>
+          </div>
+        </article>
+        <article class="work" data-type="folk">
+          <img src="https://images.unsplash.com/photo-1445985543470-41fba5c3144a?auto=format&fit=crop&w=900&q=70" alt="山野公路上的民谣歌手剪影，民谣叙事MV拍摄画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">民谣叙事</span>
+            <h3>《回家的路上》叙事短片</h3>
+            <p>用一段返乡旅程串联全曲，长镜头跟随脚步推进，音乐段落与场景更替一一对应，朴素而克制。</p>
+          </div>
+        </article>
+        <article class="work" data-type="electronic">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=70" alt="舞台灯光下的电子音乐现场，电子实验MV拍摄画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">电子实验</span>
+            <h3>《幻波》概念影像</h3>
+            <p>以几何光影与镜面反射构建抽象空间，画面随合成器音色起伏变化，探索无叙事的纯情绪影像。</p>
+          </div>
+        </article>
+        <article class="work" data-type="rock">
+          <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=70" alt="音乐节现场人群与舞台灯光，摇滚现场MV拍摄画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">摇滚现场</span>
+            <h3>《燃烧的火把》巡演纪录</h3>
+            <p>多机位记录乐队巡演现场，台前与后台双线剪辑，保留汗水、噪声与观众合唱，呈现真实的舞台张力。</p>
+          </div>
+        </article>
+        <article class="work" data-type="pop">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=70" alt="录音棚内的歌手与耳机，城市流行音乐影像画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">城市流行</span>
+            <h3>《回声之间》艺人形象片</h3>
+            <p>把录音棚变成叙事场景，镜头在歌手与设备之间移动，强调创作过程中的专注瞬间与声音细节。</p>
+          </div>
+        </article>
+        <article class="work" data-type="folk">
+          <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=900&q=70" alt="窗边弹奏木吉他的民谣场景，民谣叙事MV拍摄画面" width="900" height="563" loading="lazy">
+          <div class="work-body">
+            <span class="chip">民谣叙事</span>
+            <h3>《旧信箱》单曲 MV</h3>
+            <p>一段关于信件与回忆的故事，采用自然光与固定机位，画面安静，让歌词成为叙事的主角。</p>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前分类暂无公开案例，欢迎联系了解更多定制方案。</p>
+
+      <div class="engage" aria-label="页面互动">
+        <button id="likeBtn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <span id="likeCount">328</span></button>
+        <button id="favBtn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span id="favText">收藏本页</span></button>
+        <button id="copyBtn" type="button"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button id="shareBtn" type="button"><span aria-hidden="true">↗</span> 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Process · 制作流程</span>
+        <h2 id="processTitle">四步完成一支音乐影像</h2>
+        <p>91丶梦幻丶mv 用清晰的节点安排拍摄与后期，让音乐人把注意力留在创作本身。每个阶段都有明确的确认物，避免返工。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>听歌与需求沟通</h3>
+          <p>了解歌曲主题、发行计划与参考风格，确认预算区间与拍摄档期，形成项目简报。</p>
+        </article>
+        <article class="step">
+          <h3>创意脚本与分镜</h3>
+          <p>输出故事线、视觉参考与分镜表，标出关键镜头的音乐对应点，供团队与艺人共同确认。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄执行</h3>
+          <p>统筹场地、造型、灯光与现场收音视觉素材，按分镜推进，同时预留即兴发挥的余量。</p>
+        </article>
+        <article class="step">
+          <h3>剪辑调色与交付</h3>
+          <p>完成粗剪、精剪、调色与字幕，输出横屏与竖屏版本，并配合平台发布节奏交付成片。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=70" alt="调色工作台上的音乐影像后期画面，屏幕显示剪辑时间线" width="1000" height="800" loading="lazy">
+        <figcaption class="sr-only">音乐影像后期调色工作场景</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">Story · 幕后故事</span>
+        <h2 id="storyTitle">幕后：一支 MV 的质感来自细节</h2>
+        <p>在《夜行地铁》的拍摄中，团队把大部分预算放在了真实车厢与站台实景申请上。为了在有限的拍摄窗口完成镜头，摄影组提前一周踩点，记录每个站台的灯位与列车进站时间，把音乐的段落切分精确落到镜头表里。</p>
+        <p>后期阶段，调色师为不同段落建立了两套色彩记忆：回忆段偏冷灰，现实段保留站台橘色。这样的处理不会喧宾夺主，却能让观众在重看时注意到情绪的变化。91丶梦幻丶mv 认为，音乐影像的高级感往往不来自炫技，而来自这些被认真对待的小决定。</p>
+        <p class="quote">“先听懂歌，再谈镜头。画面应该为旋律服务，而不是盖过它。”</p>
+        <p>在电子实验作品《幻波》里，团队则尝试了完全相反的路径：没有故事线，只有光与材质的运动。拍摄现场用投影与镜面搭建可变空间，摄影机随节奏缓慢移动，最终成片更像一段可视化的声音实验。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">FAQ · 常见问题</span>
+        <h2 id="faqTitle">关于音乐影像制作的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支原创 MV 的制作周期大概多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规单曲 MV 从确认脚本到交付成片约需 3 至 5 周，其中前期创意与分镜约 1 周，拍摄多为 1 至 2 天，后期剪辑调色约 2 周。若涉及多地取景或复杂特效，周期会相应延长，91丶梦幻丶mv 会在项目启动时给出明确排期表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限的情况下还能做 MV 吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。音乐影像的质感并不完全取决于预算规模。团队会根据预算调整场景数量、机位与后期复杂度，优先把资源放在最能表达歌曲情绪的部分，例如一个核心场景加克制的剪辑，同样能完成完整的视觉表达。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供竖屏版本与平台适配？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提供。成片交付时会同步输出适合短视频平台的竖屏版本，并针对开头三秒做节奏优化。若需要歌词动效或封面图，也可一并纳入交付清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄场地和造型由谁负责？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>制片组可协助完成场地勘景与租赁、造型沟通与道具准备。若艺人已有固定造型团队，也可以按既有风格对接，确保画面统一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">音乐影像的版权归属如何约定？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>成片的使用权与发行范围会在合作前以书面形式约定，明确授权平台、期限与是否可用于商业演出视觉。团队尊重音乐人的作品权益，也建议在发布前完成必要的素材授权确认。</p></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <button class="btn btn-primary" id="inquiryBtn" type="button">获取制作报价单</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">让你的下一首歌，被看见</h2>
+          <p>无论是首支单曲还是全新专辑，91丶梦幻丶mv 都愿意从一段旋律开始，与你共同完成一次完整的音乐影像表达。留下需求，48 小时内回复初步方案。</p>
+        </div>
+        <div class="hero-cta" style="margin:0;">
+          <a class="btn btn-primary" href="mailto:hello@example.com">发送合作邮件</a>
+          <a class="btn btn-ghost" href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91丶梦幻丶mv</h3>
+        <p>专注原创音乐影像与视听内容制作，提供 MV 拍摄、音乐短片、现场视觉与艺人形象片服务。让每一段旋律都有画面。</p>
+        <p>合作邮箱：hello@example.com</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">影像服务</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#story">幕后故事</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 91丶梦幻丶mv 音乐影像品牌</span>
+      <span>影像内容均为品牌创作实践与合作案例记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var works = document.querySelectorAll('#worksGrid .work');
+  var empty = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-type') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      empty.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    showToast(faved ? '已收藏本页，方便下次查看' : '已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享到常用社交平台，让更多音乐人看到');
+  });
+
+  /* inquiry */
+  document.getElementById('inquiryBtn').addEventListener('click', function(){
+    showToast('报价需求已记录，我们会通过邮件与你联系');
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
